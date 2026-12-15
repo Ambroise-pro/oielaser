@@ -170,6 +170,7 @@
     </div>
 
 
+    <script src="carnet-bridge.js"></script>
     <script>
         // Configuration de l'application
         const APP_ID = 'default-app-id';
@@ -358,6 +359,7 @@
                     } else {
                         setPage('studentJoin');
                     }
+                    if (window.CarnetOie) CarnetOie.changed();
                 } else {
                     gameData = null;
                     showMessage("La partie n'existe plus.");
@@ -913,6 +915,7 @@
                 default:
                     appDiv.innerHTML = `<div class="text-center text-stone-700"><p class="text-2xl font-semibold animate-pulse">Chargement...</p></div>`;
             }
+            if (window.CarnetOie) CarnetOie.afterRender(currentPage);
         };
 
         const renderTeamList = (teams) => {
@@ -1385,5 +1388,6 @@
     <footer class="text-center text-xs text-stone-500 py-4">
         Labo EPS VAUBAN – Lycée VAUBAN
     </footer>
+    <script src="carnet-oie.js"></script>
 </body>
 </html>

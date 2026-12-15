@@ -56,3 +56,16 @@ Vous pouvez aussi déployer en local avec la CLI Vercel :
 npm i -g vercel
 vercel --prod
 ```
+
+## Compatibilité « Carnet de bord EPS »
+
+Quand le jeu est ouvert dans le carnet (catalogue d'applications, fichier `carnet-app.json`), le professeur voit
+un encadré « Carnet de bord » :
+
+- chaque prénom saisi par les élèves est proposé à l'association avec un élève **présent** de la classe de l'appel
+  (association automatique si elle est sans ambiguïté, corrigeable à tout moment par le menu déroulant) ;
+- les résultats (points, tirs, case atteinte, équipe, pénalités) sont envoyés **automatiquement** dans la fiche de
+  chaque élève associé, et mis à jour à chaque changement de la partie (séance `oie-<id de la partie>`) ;
+- les élèves jouent comme avant depuis leur téléphone (hors carnet) ; l'association est enregistrée dans la partie.
+
+Hors carnet, rien ne change. Fichiers : `carnet-bridge.js` (pont), `carnet-oie.js` (liaison), `carnet-app.json`.

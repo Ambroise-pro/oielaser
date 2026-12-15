@@ -1,0 +1,10 @@
+{
+  "id": "jeu-oie-laser",
+  "name": "Jeu de l'oie Laser Run",
+  "version": "1.0.0",
+  "icon": "🪿",
+  "description": "Jeu de l'oie en équipes de 2 pour la séance de Laser Run. Associe les prénoms saisis par les élèves à ta classe : points, tirs et case atteinte partent seuls dans les fiches.",
+  "activity": "Laser Run",
+  "permissions": ["students", "results"],
+  "url": "https://oielaser.vercel.app/"
+}
