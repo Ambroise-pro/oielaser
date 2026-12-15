@@ -5,6 +5,10 @@
   "icon": "🪿",
   "description": "Jeu de l'oie en équipes de 2 pour la séance de Laser Run. Associe les prénoms saisis par les élèves à ta classe : points, tirs et case atteinte partent seuls dans les fiches.",
   "activity": "Laser Run",
-  "permissions": ["students", "results"],
+  "author": "Ambroise Le Pannérer",
+  "permissions": [
+    "students",
+    "results"
+  ],
   "url": "https://jeudeloie.vercel.app/"
 }
